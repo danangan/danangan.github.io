@@ -50,6 +50,15 @@ main {
   max-width: 9em;
 }
 
+.creator {
+  margin: 24px 0 0;
+  font-size: clamp(18px, 1.4vw, 32px);
+}
+
+.creator a {
+  text-underline-offset: 4px;
+}
+
 .icon {
   width: 1em;
   height: 1em;
